@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "What was the annual electric vehicle sales in the U.S. from 2018 to 2020?",
+    "ground_truth": "more than 315,000 vehicles sold annually from 2018 to 2020."
+  },
+  {
+    "id": 2,
+    "question": "What was the electric share of new vehicle sales in the U.S. in 2020?",
+    "ground_truth": "approximately 2.4%, an increase from about 2% in 2019."
+  },
+  {
+    "id": 3,
+    "question": "What percentage of U.S. electric vehicle sales in 2020 came from states with zero-emission vehicle regulations?",
+    "ground_truth": "States with ZEV regulations were responsible for about two-thirds of 2020 U.S. electric vehicle sales."
+  },
+  {
+    "id": 4,
+    "question": "How many public chargers per million population did the top ten metropolitan areas with the highest electric vehicle uptake average?",
+    "ground_truth": "averaged a 10% electric share and 935 public chargers per million population."
+  },
+  {
+    "id": 5,
+    "question": "What was the average transaction price for a new EV in Q1 2024?",
+    "ground_truth": "The average transaction price for a new EV in Q1 was $55,167."
+  },
+  {
+    "id": 6,
+    "question": "What was the year-over-year increase in EV sales volumes in Q1 2023?",
+    "ground_truth": "EV sales volumes were up 46.4% year over year."
+  },
+  {
+    "id": 7,
+    "question": "What was the percentage decrease in Tesla's sales in the U.S. in Q1 2024 compared to the previous year?",
+    "ground_truth": "Tesla sales in the U.S. were down 13.3% year over year."
+  },
+  {
+    "id": 8,
+    "question": "What is the expected EV sales penetration in the U.S. by the end of 2024?",
+    "ground_truth": "Analysts expect EV sales to reach roughly 10% of the market by the end of the year."
+  },
+  {
+    "id": 9,
+    "question": "What is the estimated investment in electric vehicle manufacturing in the U.S. since the passage of the Inflation Reduction Act?",
+    "ground_truth": "$188 billion in investments in electric vehicle and EV battery manufacturing in the U.S."
+  },
+  {
+    "id": 10,
+    "question": "How many direct EV-related jobs have been created in the U.S. since the passage of the Inflation Reduction Act?",
+    "ground_truth": "195,000 direct EV-related U.S. jobs."
+  },
+  {
+    "id": 11,
+    "question": "What was the percentage increase in Cadillac's electric vehicle sales year-over-year in Q1 2024?",
+    "ground_truth": "Cadillac achieved a 499.2% year-over-year increase in electric vehicle sales."
+  },
+  {
+    "id": 12,
+    "question": "What is the life cycle emissions advantage of electric vehicles dependent on?",
+    "ground_truth": "the source of the electricity used to charge it, which varies by region."
+  },
+  {
+    "id": 13,
+    "question": "What is the expected battery life for today's electric vehicle batteries in moderate climates?",
+    "ground_truth": "may last 12 to 15 years in moderate climates."
+  },
+  {
+    "id": 14,
+    "question": "What is the average fuel economy estimate for the 2024 Toyota Corolla Hybrid?",
+    "ground_truth": "EPA combined city-and-highway fuel economy estimate of 50 miles per gallon (MPG)."
+  },
+  {
+    "id": 15,
+    "question": "What was the percentage decrease in Tesla's average transaction price in Q1 2024 compared to the previous year?",
+    "ground_truth": "down roughly 13.5% year over year."
+  },
+  {
+    "id": 16,
+    "question": "What is the expected EV sales penetration in the U.S. by 2025?",
+    "ground_truth": "forecast is for 2.34 million units, or 13.8% penetration."
+  },
+  {
+    "id": 17,
+    "question": "What is the total number of publicly accessible charging stations in the United States as of 2024?",
+    "ground_truth": "more than 60,000 in 2024, offering more than 162,000 charging ports."
+  },
+  {
+    "id": 18,
+    "question": "What is the expected growth rate for global battery electric vehicle volume this year according to Citi Research?",
+    "ground_truth": "forecast sees electric vehicles’ global volume growing modestly this year but after that, it’s pedal to the metal."
+  },
+  {
+    "id": 19,
+    "question": "What is the primary benefit of electric vehicles mentioned in the Alternative Fuels Data Center?",
+    "ground_truth": "help improve fuel economy, lower fuel costs, and reduce emissions."
+  },
+  {
+    "id": 20,
+    "question": "What is the expected impact of the Inflation Reduction Act on EV manufacturing investments?",
+    "ground_truth": "driven by historic federal policies that have catalyzed tremendous investment and job creation."
+  }
+]

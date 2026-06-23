@@ -1,0 +1,14 @@
+# Lab Day 19: GraphRAG — core dependencies (Option A: NetworkX + ChromaDB)
+networkx>=3.2
+matplotlib>=3.8
+neo4j>=5.0
+openai>=1.40
+pandas>=2.0
+python-dotenv>=1.0
+chromadb>=0.5
+langchain>=0.2
+langchain-openai>=0.1
+langchain-core>=0.2
+nbformat>=5.10
+
+# Option C NodeRAG: cài riêng → pip install -r requirements-noderag.txt

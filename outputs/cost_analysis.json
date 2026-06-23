@@ -1,0 +1,26 @@
+{
+  "dataset": "E:\\VinAI20K\\Day19-Track3\\dataset",
+  "num_documents": 70,
+  "graph": {
+    "num_nodes": 750,
+    "num_edges": 607,
+    "num_triples": 607
+  },
+  "extraction": {
+    "total_tokens": 124386,
+    "elapsed_seconds": 398.17,
+    "api_calls": 70
+  },
+  "benchmark_5": {
+    "num_questions": 5,
+    "flat_rag_accuracy_pct": 40.0,
+    "graph_rag_accuracy_pct": 0.0,
+    "hallucination_cases": 0
+  },
+  "benchmark_20": {
+    "num_questions": 20,
+    "flat_rag_accuracy_pct": 55.0,
+    "graph_rag_accuracy_pct": 40.0,
+    "hallucination_cases": 2
+  }
+}

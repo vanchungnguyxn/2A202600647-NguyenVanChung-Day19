@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What was the electric vehicle market share in the U.S. in 2020, and how does it compare to the market share in 2019?",
+    "ground_truth": "In 2020, the electric share of new vehicle sales was approximately 2.4%, an increase from about 2% in 2019."
+  },
+  {
+    "id": 2,
+    "question": "Which states had a combined new electric vehicle share of 5% and how many more electric models were available in those states compared to states without ZEV regulations?",
+    "ground_truth": "States with zero-emission vehicle (ZEV) regulations had a combined new electric vehicle share of 5% and typically at least 13 more electric models available than states without such regulations."
+  },
+  {
+    "id": 3,
+    "question": "How did Tesla's market share change from Q1 2023 to Q1 2024, and what was the impact on overall EV sales growth in the U.S.?",
+    "ground_truth": "Tesla’s share of the electric vehicle market in Q1 2024 was 51.3%, down from 61.7% one year earlier, influencing the overall market dynamics as Tesla's sales took a hit."
+  },
+  {
+    "id": 4,
+    "question": "What factors contributed to the slowdown in EV sales growth in the U.S. in Q1 2024, and which brands saw significant increases in sales?",
+    "ground_truth": "The slowdown in EV sales growth in the U.S. in Q1 2024 was influenced by Tesla's sales decline, while brands like BMW, Cadillac, Ford, Hyundai, Kia, Lexus, Mercedes, Rivian, and Vinfast saw significant EV sales increases."
+  },
+  {
+    "id": 5,
+    "question": "What is the expected EV sales penetration in the U.S. by the end of 2024, and how does it compare to the penetration in Q1 2024?",
+    "ground_truth": "Cox Automotive forecasts EV sales in the U.S. to increase year over year in 2024, expecting EV sales to reach roughly 10% of the market by the end of the year, up from 7.3% in the first quarter."
+  }
+]

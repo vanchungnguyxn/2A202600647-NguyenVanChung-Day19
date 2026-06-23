@@ -1,0 +1,11 @@
+# Option C — NodeRAG
+# LƯU Ý: NodeRAG 0.1.0 yêu cầu Python 3.10–3.12 (KHÔNG hỗ trợ Python 3.14).
+# Lab chính dùng Option A (NetworkX) — KHÔNG cần cài file này để nộp bài.
+#
+# Nếu muốn thử NodeRAG, tạo venv Python 3.11:
+#   py -3.11 -m venv .venv-noderag
+#   .venv-noderag\Scripts\activate
+#   pip install -r requirements.txt
+#   pip install -r requirements-noderag.txt
+#
+NodeRAG>=0.1.0

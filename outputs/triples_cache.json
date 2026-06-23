@@ -1,0 +1,3037 @@
+[
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "electric share of new vehicle sales approximately 2.4% in 2020"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "electric vehicle share of 5% in states with ZEV regulations"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "1.3% average electric vehicle share in states without ZEV regulations"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "two-thirds of 2020 U.S. electric vehicle sales from states with ZEV regulations"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "10% electric share in top ten metropolitan areas with highest uptake"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "935 public chargers per million population in top ten metropolitan areas"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "430 workplace chargers per million population in top ten metropolitan areas"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales growth slows"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "268,909 new electric vehicles sold in Q1 2024"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV share of total new-vehicle sales 7.3% in Q1 2024"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "Sales in Q1 rose 2.6% YoY"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "Sales fell 15.2% compared to Q4 2023"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales volumes up 46.4% YoY in Q1 2023"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales higher by 81.2% YoY in Q1 2022"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "Sales down 13.3% YoY in Q1 2024"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "Market share 51.3% in Q1 2024"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "Market share down from 61.7% one year earlier"
+  },
+  {
+    "subject": "Cadillac",
+    "predicate": "HAS_METRIC",
+    "object": "499.2% year-over-year increase in EV sales"
+  },
+  {
+    "subject": "Mercedes",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales up 66.9%"
+  },
+  {
+    "subject": "BMW",
+    "predicate": "HAS_METRIC",
+    "object": "62.6% increase in EV sales compared to Q1 2023"
+  },
+  {
+    "subject": "Audi",
+    "predicate": "HAS_METRIC",
+    "object": "Q1 EV sales grew 28.8% YoY"
+  },
+  {
+    "subject": "Chevy Bolt",
+    "predicate": "HAS_METRIC",
+    "object": "Sales fell 64.3% YoY in Q1"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "HAS_METRIC",
+    "object": "86.1% year-over-year increase in Q1 EV sales"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "FORECASTS",
+    "object": "EV sales in the U.S. to increase YoY in 2024"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "EV sales to reach roughly 10% of the market by end of the year"
+  },
+  {
+    "subject": "United States",
+    "predicate": "REGULATES",
+    "object": "transportation sector as largest source of greenhouse gas emissions"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "PRODUCES",
+    "object": "zero tailpipe emissions"
+  },
+  {
+    "subject": "PHEVs",
+    "predicate": "PRODUCES",
+    "object": "no tailpipe emissions in all-electric mode"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "life cycle emissions advantage over conventional vehicles"
+  },
+  {
+    "subject": "National Renewable Energy Laboratory",
+    "predicate": "FORECASTS",
+    "object": "batteries may last 12 to 15 years in moderate climates"
+  },
+  {
+    "subject": "Battery prices",
+    "predicate": "FORECASTS",
+    "object": "expected to continue declining"
+  },
+  {
+    "subject": "Clean Vehicle Tax Credits",
+    "predicate": "PASSED_IN",
+    "object": "federal incentives for clean vehicles"
+  },
+  {
+    "subject": "Toyota Corolla Hybrid",
+    "predicate": "HAS_METRIC",
+    "object": "EPA combined fuel economy estimate of 50 MPG"
+  },
+  {
+    "subject": "2024 Corolla",
+    "predicate": "HAS_METRIC",
+    "object": "EPA combined fuel economy estimate of 35 MPG"
+  },
+  {
+    "subject": "United States",
+    "predicate": "HAS_METRIC",
+    "object": "more than 60,000 publicly accessible charging stations in 2024"
+  },
+  {
+    "subject": "United States",
+    "predicate": "HAS_METRIC",
+    "object": "more than 162,000 charging ports in 2024"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "FORECASTS",
+    "object": "global battery electric vehicle (BEV) volume will grow a modest 12% this year"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "FORECASTS",
+    "object": "global EV adoption to 33% by 2030"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "FORECASTS",
+    "object": "1.47 million units of new EV sales, or 9.1% penetration in 2024"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "FORECASTS",
+    "object": "2.34 million units, or 13.8% penetration in 2025"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "HAS_METRIC",
+    "object": "U.S. EV market accounts for around 70% of total sales by seven nameplates"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "PASSED_IN",
+    "object": "2024"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "$188 billion in investments in electric vehicle and EV battery manufacturing"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "195,000 direct EV-related jobs"
+  },
+  {
+    "subject": "Georgia",
+    "predicate": "HAS_METRIC",
+    "object": "$31.2 billion in EV investments"
+  },
+  {
+    "subject": "Georgia",
+    "predicate": "HAS_METRIC",
+    "object": "38,700 announced jobs"
+  },
+  {
+    "subject": "Michigan",
+    "predicate": "HAS_METRIC",
+    "object": "more than $20 billion in announced manufacturing investments"
+  },
+  {
+    "subject": "North Carolina",
+    "predicate": "HAS_METRIC",
+    "object": "$19 billion in announced EV investments"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "private investments higher than every other region since 2021"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "more than three times higher than investments from 2016 to 2020"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "60% of new vehicle registrations last year"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "40% of global electric car stock"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "65% of battery production"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "80% of cathode production"
+  },
+  {
+    "subject": "China",
+    "predicate": "FOUNDED_IN",
+    "object": "300 EV producers in 2021"
+  },
+  {
+    "subject": "NIO",
+    "predicate": "ACQUIRED_BY",
+    "object": "Hefei city government intervention in early 2020"
+  },
+  {
+    "subject": "Berkshire Hathaway",
+    "predicate": "OWNS",
+    "object": "10% stake in BYD"
+  },
+  {
+    "subject": "2020",
+    "predicate": "PASSED_IN",
+    "object": "renewables became the second-most prevalent U.S. electricity source"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "energy efficiency 87%-91%"
+  },
+  {
+    "subject": "gasoline vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "energy conversion 16%-25%"
+  },
+  {
+    "subject": "Argonne National Laboratory",
+    "predicate": "FORECASTS",
+    "object": "GHG emissions for gasoline car and EV with 300-mile electric range"
+  },
+  {
+    "subject": "2010",
+    "predicate": "FOUNDED_IN",
+    "object": "modern EVs first entered the market"
+  },
+  {
+    "subject": "2016",
+    "predicate": "FOUNDED_IN",
+    "object": "less than 0.5% failure rate for EVs"
+  },
+  {
+    "subject": "DOE",
+    "predicate": "INVESTED_IN",
+    "object": "$13 billion towards improving transmission and distribution infrastructure"
+  },
+  {
+    "subject": "BEVs",
+    "predicate": "HAS_METRIC",
+    "object": "74% of global EV sales in 2019"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "2.5% share of all new car sales last year"
+  },
+  {
+    "subject": "BEVs",
+    "predicate": "HAS_METRIC",
+    "object": "93% growth in Europe in 2019"
+  },
+  {
+    "subject": "BEVs",
+    "predicate": "HAS_METRIC",
+    "object": "17% growth in China in 2019"
+  },
+  {
+    "subject": "BEVs",
+    "predicate": "HAS_METRIC",
+    "object": "2% decline in the United States market in 2019"
+  },
+  {
+    "subject": "Norway",
+    "predicate": "HAS_METRIC",
+    "object": "56% market share in 2019"
+  },
+  {
+    "subject": "United Kingdom",
+    "predicate": "PASSED_IN",
+    "object": "commitment to net zero emissions by 2050"
+  },
+  {
+    "subject": "United Kingdom",
+    "predicate": "PASSED_IN",
+    "object": "proposed ban on sale of all polluting vehicles by 2035"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "FORECASTS",
+    "object": "cut greenhouse gas emissions by 40%"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "DISPLACES",
+    "object": "1.7 million barrels per day of oil usage"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "3% of total road fuel demand"
+  },
+  {
+    "subject": "China",
+    "predicate": "DOMINATES",
+    "object": "global EV market"
+  },
+  {
+    "subject": "Battery demand",
+    "predicate": "FORECASTS",
+    "object": "rising quickly"
+  },
+  {
+    "subject": "Battery manufacturing",
+    "predicate": "LOCATED_IN",
+    "object": "China"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "Q1 2024 revenue $26.0 billion up 18% QoQ up 262% YoY"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "GAAP earnings per diluted share $5.98 up 21% QoQ up 629% YoY"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "Non-GAAP earnings per diluted share $6.12 up 19% QoQ up 461% YoY"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "quarterly cash dividend increased by 150% from $0.04 to $0.10 per share"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "dividend equivalent to $0.01 per share on post-split basis"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "HAS_METRIC",
+    "object": "ten-for-one forward stock split"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "REPORTS",
+    "object": "preliminary unaudited financial and operational results for the nine months ended September 30, 2023"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "HAS_METRIC",
+    "object": "approximately 60,000 vehicles expected to deliver for this year"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "HAS_METRIC",
+    "object": "gross margin of approximately 2% for the full year"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "FOUNDED_IN",
+    "object": "2017"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "LOCATED_IN",
+    "object": "Gothenburg, Sweden"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "PRODUCES",
+    "object": "five performance EVs by 2026"
+  },
+  {
+    "subject": "Polestar 2",
+    "predicate": "FOUNDED_IN",
+    "object": "2019"
+  },
+  {
+    "subject": "Polestar 3",
+    "predicate": "FOUNDED_IN",
+    "object": "2022"
+  },
+  {
+    "subject": "Polestar 4",
+    "predicate": "FOUNDED_IN",
+    "object": "2023"
+  },
+  {
+    "subject": "Polestar 0",
+    "predicate": "FORECASTS",
+    "object": "climate-neutral production car by 2030"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "21,912 vehicles delivered Q3 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "115% year-over-year increase Q3 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "US$511.6 million revenue Q3 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "49.3% year-over-year revenue increase Q3 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "MARKET_SHARE",
+    "object": "top-selling automotive brand in Vietnam September 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "MARKET_SHARE",
+    "object": "top-selling automotive brand in Vietnam October 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "MARKET_SHARE",
+    "object": "top-selling automotive brand in Vietnam first ten months of 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "80,000-vehicle delivery target 2024"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "300,000 EVs per year factory capacity"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "LOCATED_IN",
+    "object": "Vietnam"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "PARTNERS_WITH",
+    "object": "Vingroup for loans"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "HAS_METRIC",
+    "object": "$3.5 billion potential injection by end of 2026"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "ACQUIRED_BY",
+    "object": "global expansion strategy"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "CEO_OF",
+    "object": "Madam Thuy Le"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "CEO_OF",
+    "object": "Ms. Lan Anh Nguyen"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "DELIVERED",
+    "object": "16,089 vehicles in April 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "99% increase from April 2023"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "DELIVERED",
+    "object": "18,616 vehicles in May 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "115% increase from May 2023"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "LAUNCHED",
+    "object": "ZEEKR 001 2024 model in February 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "LAUNCHED",
+    "object": "ZEEKR 009 Grand in April 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "DELIVERED",
+    "object": "33,059 vehicles in Q1 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "117% increase year-over-year in Q1 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "FORECASTS",
+    "object": "230,000 vehicles for full-year 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "71.0% increase in total revenues in Q1 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "154.9% increase in gross profit year-over-year in Q1 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "3.9 percentage points increase in vehicle margin year-over-year"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "HAS_METRIC",
+    "object": "RMB3,791.1 million cash as of March 31, 2024"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "FOUNDED_IN",
+    "object": "March 2021"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "CEO_OF",
+    "object": "Andy An"
+  },
+  {
+    "subject": "ZEEKR",
+    "predicate": "ACQUIRED_BY",
+    "object": "Geely Group"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "shares were on average 15% lower in 2023 than in 2021-2022"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "HAS_METRIC",
+    "object": "average stock fell 15% in 2023 relative to 2022"
+  },
+  {
+    "subject": "pure play EV carmakers",
+    "predicate": "HAS_METRIC",
+    "object": "market capitalisation fell by nearly 20% on average relative to 2022"
+  },
+  {
+    "subject": "CATL",
+    "predicate": "HAS_METRIC",
+    "object": "trading near a three-year low in early 2024"
+  },
+  {
+    "subject": "Stellantis",
+    "predicate": "INVESTED_IN",
+    "object": "USD 155 million in Argentina for copper demand"
+  },
+  {
+    "subject": "Volkswagen",
+    "predicate": "INVESTED_IN",
+    "object": "USD 100 million in a Special Purpose Acquisition Company"
+  },
+  {
+    "subject": "Glencore",
+    "predicate": "INVESTED_IN",
+    "object": "USD 100 million in a Special Purpose Acquisition Company"
+  },
+  {
+    "subject": "Chrysler",
+    "predicate": "INVESTED_IN",
+    "object": "USD 100 million in a Special Purpose Acquisition Company"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PARTNERS_WITH",
+    "object": "Korean battery makers regarding lithium supply"
+  },
+  {
+    "subject": "AustralianSuper",
+    "predicate": "INVESTED_IN",
+    "object": "AUD 560 million in Pilbara Minerals"
+  },
+  {
+    "subject": "Albermarle",
+    "predicate": "HAS_METRIC",
+    "object": "plans to reduce annual costs by nearly USD 100 million"
+  },
+  {
+    "subject": "Mercedes-Benz Group AG",
+    "predicate": "HAS_METRIC",
+    "object": "EBIT €19.7 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Cars",
+    "predicate": "HAS_METRIC",
+    "object": "Return on Sales 12.6% 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Vans",
+    "predicate": "HAS_METRIC",
+    "object": "Return on Sales 15.1% 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Mobility",
+    "predicate": "HAS_METRIC",
+    "object": "Return on Equity 12.3% 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Free Cash Flow €11.3 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Net Liquidity €31.7 billion end of 2022"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Group investments €3.7 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "R&D expenditure €10.0 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Sales volumes 2,044,100 units 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Battery electric vehicles 12% of sales 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Cars",
+    "predicate": "HAS_METRIC",
+    "object": "Cash Flow Before Interest and Taxes €12.5 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Vans",
+    "predicate": "HAS_METRIC",
+    "object": "Revenue €20.3 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Vans",
+    "predicate": "HAS_METRIC",
+    "object": "Adjusted EBIT €3.1 billion 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Vans",
+    "predicate": "HAS_METRIC",
+    "object": "Unit sales 447,800 units 2023"
+  },
+  {
+    "subject": "Mercedes-Benz Vans",
+    "predicate": "HAS_METRIC",
+    "object": "Sales growth 13% in the U.S."
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "HAS_METRIC",
+    "object": "Sales of electric vans 5% of total sales 2023"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "PRODUCES",
+    "object": "key technology to decarbonise road transport"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "over 15% of global energy-related emissions"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "18% of new cars sold in 2023"
+  },
+  {
+    "subject": "Electric car sales",
+    "predicate": "HAS_METRIC",
+    "object": "3.5 million higher than in 2022"
+  },
+  {
+    "subject": "Electric car sales",
+    "predicate": "HAS_METRIC",
+    "object": "35% year-on-year increase in 2023"
+  },
+  {
+    "subject": "Electric cars",
+    "predicate": "HAS_METRIC",
+    "object": "18% of all cars sold in 2023"
+  },
+  {
+    "subject": "Electric car sales",
+    "predicate": "HAS_METRIC",
+    "object": "65% of total car sales in 2030"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "DISPLACES",
+    "object": "0.9 Mb/d of oil in 2023"
+  },
+  {
+    "subject": "Electric vehicles",
+    "predicate": "DISPLACES",
+    "object": "8.2 Mb/d of oil in 2030"
+  },
+  {
+    "subject": "Battery manufacturing",
+    "predicate": "HAS_METRIC",
+    "object": "2.5 TWh in 2023"
+  },
+  {
+    "subject": "Battery manufacturing capacity",
+    "predicate": "HAS_METRIC",
+    "object": "9 TWh by 2030"
+  },
+  {
+    "subject": "Battery production",
+    "predicate": "HAS_METRIC",
+    "object": "25% higher than in 2022"
+  },
+  {
+    "subject": "REE",
+    "predicate": "FOUNDED_IN",
+    "object": "2019"
+  },
+  {
+    "subject": "REE",
+    "predicate": "FOUNDED_IN",
+    "object": "2020"
+  },
+  {
+    "subject": "REE",
+    "predicate": "FOUNDED_IN",
+    "object": "2021"
+  },
+  {
+    "subject": "REE",
+    "predicate": "FOUNDED_BY",
+    "object": "Daniel Barel"
+  },
+  {
+    "subject": "REE",
+    "predicate": "PRODUCES",
+    "object": "electric vehicle platforms"
+  },
+  {
+    "subject": "REE",
+    "predicate": "LOCATED_IN",
+    "object": "Tel-Aviv"
+  },
+  {
+    "subject": "REE",
+    "predicate": "HAS_METRIC",
+    "object": "35% more cargo space"
+  },
+  {
+    "subject": "REE",
+    "predicate": "PARTNERS_WITH",
+    "object": "EAVX"
+  },
+  {
+    "subject": "REE",
+    "predicate": "PARTNERS_WITH",
+    "object": "Navya"
+  },
+  {
+    "subject": "REE",
+    "predicate": "PARTNERS_WITH",
+    "object": "leading logistics company"
+  },
+  {
+    "subject": "REE",
+    "predicate": "PARTNERS_WITH",
+    "object": "leading global commercial vehicle OEM"
+  },
+  {
+    "subject": "REE",
+    "predicate": "MARKET_SHARE",
+    "object": "North American market"
+  },
+  {
+    "subject": "REE",
+    "predicate": "REPORTS",
+    "object": "progress on homologation activities"
+  },
+  {
+    "subject": "REE",
+    "predicate": "FORECASTS",
+    "object": "initial firm orders by end of 2022"
+  },
+  {
+    "subject": "REE",
+    "predicate": "HAS_METRIC",
+    "object": "production capabilities to support serial production in 2023"
+  },
+  {
+    "subject": "Nikola Corporation",
+    "predicate": "REPORTS",
+    "object": "financial results and business updates for Q1 2023"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "CEO_OF",
+    "object": "Michael Lohscheller"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "FOCUSES",
+    "object": "North American market"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "PARTNERS_WITH",
+    "object": "Iveco Group"
+  },
+  {
+    "subject": "Iveco Group",
+    "predicate": "ACQUIRED_BY",
+    "object": "$35 million cash consideration and 20.6 million shares of Nikola common stock"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "REGULATES",
+    "object": "zero-emissions vehicles"
+  },
+  {
+    "subject": "California",
+    "predicate": "PASSED_IN",
+    "object": "Advanced Clean Fleets regulation"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "PRODUCES",
+    "object": "battery electric trucks"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "PRODUCES",
+    "object": "hydrogen fuel cell trucks"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "HAS_METRIC",
+    "object": "63 Tre battery electric trucks produced in Q1"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "HAS_METRIC",
+    "object": "31 Tre battery electric trucks delivered to dealers"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "HAS_METRIC",
+    "object": "33 retail sales in Q1"
+  },
+  {
+    "subject": "Coolidge",
+    "predicate": "LOCATED_IN",
+    "object": "Arizona"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "FORECASTS",
+    "object": "begin battery module and pack manufacturing by end of July"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "FORECASTS",
+    "object": "Bosch Fuel Cell Power Module assembly by December 2023"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "REPORTS",
+    "object": "CADSI stable from Q1 to Q2 2024"
+  },
+  {
+    "subject": "US auto dealers",
+    "predicate": "HAS_METRIC",
+    "object": "Q2 market index score 42"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "CEO_OF",
+    "object": "Jonathan Smoke"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "REPORTS",
+    "object": "profit index increased to 36 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "new-vehicle sales index Q2 reading 53"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "used-vehicle sales index Q2 score 42"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales index score 41"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "EV market expectations index score 39"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "36% of dealers cite Political Climate as a factor holding back business"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "REPORTS",
+    "object": "Q3 2024 Dealer Sentiment Index shows market sentiment score of 40"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "FORECASTS",
+    "object": "U.S. automobile dealers view market as weak"
+  },
+  {
+    "subject": "Independent dealers",
+    "predicate": "HAS_METRIC",
+    "object": "score of 37, second lowest in survey history"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "score of 50 in Q3"
+  },
+  {
+    "subject": "U.S. auto dealers",
+    "predicate": "FORECASTS",
+    "object": "auto market to weaken in coming three months"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "market outlook index score of 49"
+  },
+  {
+    "subject": "Independent dealers",
+    "predicate": "HAS_METRIC",
+    "object": "market outlook score of 39"
+  },
+  {
+    "subject": "Cost index",
+    "predicate": "HAS_METRIC",
+    "object": "record high of 77 in Q3"
+  },
+  {
+    "subject": "Dealer profitability index",
+    "predicate": "HAS_METRIC",
+    "object": "score of 34 in Q3"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "profitability index of 43"
+  },
+  {
+    "subject": "Independent dealers",
+    "predicate": "HAS_METRIC",
+    "object": "profitability index of 30"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "score of 51 for new-vehicle sales"
+  },
+  {
+    "subject": "Overall used-vehicle sales index",
+    "predicate": "HAS_METRIC",
+    "object": "43 in Q3"
+  },
+  {
+    "subject": "Price pressure index",
+    "predicate": "HAS_METRIC",
+    "object": "66"
+  },
+  {
+    "subject": "EV sales",
+    "predicate": "HAS_METRIC",
+    "object": "overall score of 44 in Q3"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "PASSED_IN",
+    "object": "2022"
+  },
+  {
+    "subject": "EV tax credit index",
+    "predicate": "HAS_METRIC",
+    "object": "score of 58 in latest survey"
+  },
+  {
+    "subject": "Political Climate",
+    "predicate": "HAS_METRIC",
+    "object": "44% of dealers noted it as a factor holding back business"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "49% noted Political Climate as a factor holding them back"
+  },
+  {
+    "subject": "Limited Inventory",
+    "predicate": "DISPLACES",
+    "object": "No. 8 factor holding back business in Q3"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "received US$3.1 billion in tax credits"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "INVESTED_IN",
+    "object": "US$400 billion into clean energy"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "FORECASTS",
+    "object": "build at least 500,000 charging stations by 2030"
+  },
+  {
+    "subject": "Deloitte",
+    "predicate": "REPORTS",
+    "object": "68 percent of respondents were very concerned about their carbon footprint"
+  },
+  {
+    "subject": "Deloitte",
+    "predicate": "REPORTS",
+    "object": "86 percent of respondents believe government should play a role in US energy strategy"
+  },
+  {
+    "subject": "Nikola",
+    "predicate": "HAS_METRIC",
+    "object": "valuation of US$34 billion in June"
+  },
+  {
+    "subject": "NIO",
+    "predicate": "HAS_METRIC",
+    "object": "rose 1,084 percent in one year"
+  },
+  {
+    "subject": "Workhorse",
+    "predicate": "HAS_METRIC",
+    "object": "gains as high as 1,000 percent"
+  },
+  {
+    "subject": "QuantumScape",
+    "predicate": "HAS_METRIC",
+    "object": "market capitalization of $40 billion"
+  },
+  {
+    "subject": "US",
+    "predicate": "REGULATES",
+    "object": "outbound investment to China"
+  },
+  {
+    "subject": "Joe Biden",
+    "predicate": "CEO_OF",
+    "object": "US"
+  },
+  {
+    "subject": "US",
+    "predicate": "PASSED_IN",
+    "object": "Inflation Reduction Act"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "FOUNDED_IN",
+    "object": "August 2022"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "US$740bn"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "Rmb150bn in subsidies"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "US$22bn in subsidies"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "48.5% of new-car sales by 2027"
+  },
+  {
+    "subject": "China",
+    "predicate": "DOMINATES",
+    "object": "new-energy vehicles"
+  },
+  {
+    "subject": "EV",
+    "predicate": "HAS_METRIC",
+    "object": "global sales grew 40% last year"
+  },
+  {
+    "subject": "EV",
+    "predicate": "FORECASTS",
+    "object": "sales to grow by 20% in 2024"
+  },
+  {
+    "subject": "1.3 billion",
+    "predicate": "DISPLACES",
+    "object": "internal combustion engine vehicles (ICE) with EVs by 2040"
+  },
+  {
+    "subject": "40 million",
+    "predicate": "HAS_METRIC",
+    "object": "EVs on the road today"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DOMINATES",
+    "object": "cornerstone technology companies"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "MARKET_SHARE",
+    "object": "top global EV seller in Q4 of 2023"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "MARKET_SHARE",
+    "object": "surpassed by BYD"
+  },
+  {
+    "subject": "China",
+    "predicate": "FORECASTS",
+    "object": "account for about 10 million of the EVs sold globally"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "to sell nearly 2 million EVs"
+  },
+  {
+    "subject": "Europe",
+    "predicate": "FORECASTS",
+    "object": "sales growth expected to be in the single digits"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "REGULATES",
+    "object": "limit the number of brands that qualify for the full $7,500 credit for EV purchases"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "HAS_METRIC",
+    "object": "P/S is 0.9"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "P/S has declined from 10 to 6"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "2 million vehicles sold in 2019"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "2.5% market share of all new car sales last year"
+  },
+  {
+    "subject": "BEVs",
+    "predicate": "HAS_METRIC",
+    "object": "increase of 6 percentage points since 2018"
+  },
+  {
+    "subject": "United Kingdom",
+    "predicate": "PASSED_IN",
+    "object": "net zero emissions target by 2050"
+  },
+  {
+    "subject": "United Kingdom",
+    "predicate": "PASSED_IN",
+    "object": "ban on sale of all polluting vehicles by 2035"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "FORECASTS",
+    "object": "EV sales in the US would surpass 1 million mark in 2023"
+  },
+  {
+    "subject": "Kelley Blue Book",
+    "predicate": "REPORTS",
+    "object": "1.2 million US vehicle buyers opted for electric vehicles in 2023"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "MARKET_SHARE",
+    "object": "7.6% of total US vehicle market in 2023"
+  },
+  {
+    "subject": "EV sales",
+    "predicate": "HAS_METRIC",
+    "object": "52% increase Q4 2023 compared to Q4 2022"
+  },
+  {
+    "subject": "Americans",
+    "predicate": "PURCHASES",
+    "object": "317,168 EVs between October and December 2023"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "MARKET_SHARE",
+    "object": "8.1% of all new car sales Q4 2023"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "FORECASTS",
+    "object": "EV market share expected to surpass 10% in the coming year"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "average price dropped to USD 50,051 by December 2023"
+  },
+  {
+    "subject": "ICE vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "average price stood at USD 48,759"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "55% of electric vehicle purchases in 2023"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "MARKET_SHARE",
+    "object": "declined from 65% in 2022"
+  },
+  {
+    "subject": "Model Y",
+    "predicate": "HAS_METRIC",
+    "object": "over 394,000 units sold in 2023"
+  },
+  {
+    "subject": "Model 3",
+    "predicate": "HAS_METRIC",
+    "object": "220,910 units sold in 2023"
+  },
+  {
+    "subject": "BMW",
+    "predicate": "MARKET_SHARE",
+    "object": "12.5% of total sales from EVs in 2023"
+  },
+  {
+    "subject": "Mercedes-Benz",
+    "predicate": "MARKET_SHARE",
+    "object": "11.4% of brand sales from EVs in 2023"
+  },
+  {
+    "subject": "Audi",
+    "predicate": "MARKET_SHARE",
+    "object": "11.0% of brand sales from EVs in 2023"
+  },
+  {
+    "subject": "Volkswagen",
+    "predicate": "MARKET_SHARE",
+    "object": "11.5% of sales from EVs in 2023"
+  },
+  {
+    "subject": "Chevy Bolt EV",
+    "predicate": "HAS_METRIC",
+    "object": "62,045 units sold in 2023"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "HAS_METRIC",
+    "object": "40,771 electric crossovers sold in 2023"
+  },
+  {
+    "subject": "Rivian",
+    "predicate": "HAS_METRIC",
+    "object": "24,783 R1S electric SUVs sold in 2023"
+  },
+  {
+    "subject": "Rivian",
+    "predicate": "HAS_METRIC",
+    "object": "over 50,000 EVs delivered in total"
+  },
+  {
+    "subject": "Kelley Blue Book",
+    "predicate": "FORECASTS",
+    "object": "over 70 EV options expected in next two years"
+  },
+  {
+    "subject": "EcoPro BM",
+    "predicate": "HAS_METRIC",
+    "object": "stock price closed at 126,100 won, down 11,900 won (-8.62%)"
+  },
+  {
+    "subject": "EcoPro",
+    "predicate": "HAS_METRIC",
+    "object": "stock price down -5.87%"
+  },
+  {
+    "subject": "Enchem",
+    "predicate": "HAS_METRIC",
+    "object": "stock price down -8.39%"
+  },
+  {
+    "subject": "LG Energy Solution",
+    "predicate": "HAS_METRIC",
+    "object": "stock price down -4.32%"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "HAS_METRIC",
+    "object": "global penetration rising to 13% this year from 12% in 2023"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "HAS_METRIC",
+    "object": "U.S. at 37%, Europe at 40% and China at 48% by 2030"
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "HAS_METRIC",
+    "object": "new sales penetration rising close to ~8% in the U.S."
+  },
+  {
+    "subject": "Citi Research",
+    "predicate": "HAS_METRIC",
+    "object": "seven nameplates account for around 70% of total sales"
+  },
+  {
+    "subject": "IDTechEx",
+    "predicate": "FORECASTS",
+    "object": "EV market significant growth across the globe"
+  },
+  {
+    "subject": "IDTechEx",
+    "predicate": "FORECASTS",
+    "object": "9.6-fold increase in BEV & PHEV car sales by 2031 compared to 2020"
+  },
+  {
+    "subject": "IDTechEx",
+    "predicate": "FORECASTS",
+    "object": "silicon demand to surge by over 100× by 2031"
+  },
+  {
+    "subject": "IDTechEx",
+    "predicate": "FORECASTS",
+    "object": "11.9-fold increase in aluminum demand for battery pack materials in 2031 compared to 2020"
+  },
+  {
+    "subject": "IDTechEx",
+    "predicate": "FORECASTS",
+    "object": "15.3-fold increase in copper demand for battery pack materials in 2031 compared to 2020"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "154% growth in EV sales compared to last year"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "HAS_METRIC",
+    "object": "26% market share in EV sales"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "average battery capacity 43% higher than Europe and 71% higher than China"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "average battery capacity increased by 81% between 2015 - 2020"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "average battery capacity increased by 71% between 2015 - 2020"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "REPORTS",
+    "object": "Q3 2024 Dealer Sentiment Index score 40"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "Dealer sentiment score down from 42 in Q2 and 45 last year"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "sentiment score 50"
+  },
+  {
+    "subject": "Independent dealers",
+    "predicate": "HAS_METRIC",
+    "object": "sentiment score 37"
+  },
+  {
+    "subject": "Dealers",
+    "predicate": "HAS_METRIC",
+    "object": "market outlook index falling to 42"
+  },
+  {
+    "subject": "Franchised dealers",
+    "predicate": "HAS_METRIC",
+    "object": "market outlook score 49"
+  },
+  {
+    "subject": "Independent dealers",
+    "predicate": "HAS_METRIC",
+    "object": "market outlook score 39"
+  },
+  {
+    "subject": "Cost index",
+    "predicate": "HAS_METRIC",
+    "object": "record high of 77"
+  },
+  {
+    "subject": "Electric vehicle (EV)",
+    "predicate": "HAS_METRIC",
+    "object": "sentiment uptick in Q3 but below last year’s levels"
+  },
+  {
+    "subject": "Japan",
+    "predicate": "INVESTED_IN",
+    "object": "$2.4 billion in EV battery production subsidies"
+  },
+  {
+    "subject": "Hyundai",
+    "predicate": "PRODUCES",
+    "object": "2025 Ioniq 5 N with free level 2 home charger"
+  },
+  {
+    "subject": "US",
+    "predicate": "REGULATES",
+    "object": "electric vehicle market"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "more than half of all EV sales"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "REPORTS",
+    "object": "lowest quarterly earnings in two years"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "$138bn drop in stock value"
+  },
+  {
+    "subject": "General Motors",
+    "predicate": "FOUNDED_IN",
+    "object": "2035 goal of phasing out internal combustion engines"
+  },
+  {
+    "subject": "General Motors",
+    "predicate": "HAS_METRIC",
+    "object": "400,000 EVs production goal by mid-2024"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "INVESTED_IN",
+    "object": "billions of dollars in EV investment"
+  },
+  {
+    "subject": "J.D. Power",
+    "predicate": "REPORTS",
+    "object": "2,000 new vehicle shoppers survey"
+  },
+  {
+    "subject": "J.D. Power",
+    "predicate": "HAS_METRIC",
+    "object": "29.2% of new vehicle shoppers likely to consider EV"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "$7,500 federal subsidy for EV purchase"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "median income for a family of four around $70,000"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "four of the top 10 most popular electric vehicles sold in 2023"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "average Tesla owner income near $150,000 in 2022"
+  },
+  {
+    "subject": "J.D. Power",
+    "predicate": "REPORTS",
+    "object": "one in three shoppers don't have access to home charging"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales surpassed 1 million by Q3 2023"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "sales through first three quarters of 2023 were about 58% higher than 2022"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales share reached more than 10% in Q3 2023"
+  },
+  {
+    "subject": "California",
+    "predicate": "HAS_METRIC",
+    "object": "EVs were nearly 27% of sales through September 2023"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales shares between 10% and 20% in 12 states through Q3 2023"
+  },
+  {
+    "subject": "BMW",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 40%–60% from Q3 2022"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 40%–60% from Q3 2022"
+  },
+  {
+    "subject": "Volkswagen",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 40%–60% from Q3 2022"
+  },
+  {
+    "subject": "Toyota",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 115%–125% from Q3 2022"
+  },
+  {
+    "subject": "Stellantis",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 115%–125% from Q3 2022"
+  },
+  {
+    "subject": "Hyundai",
+    "predicate": "HAS_METRIC",
+    "object": "Q3 2023 sales increased by 150%–180% from Q3 2022"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "new public and private sector announcements sum up to more than $21 billion in investments"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "3% of real GDP growth from vehicle purchases"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "FORECASTS",
+    "object": "impact on EV demand and margins"
+  },
+  {
+    "subject": "UAW",
+    "predicate": "HAS_METRIC",
+    "object": "wage increases upward of 60% for new hires"
+  },
+  {
+    "subject": "March 2024",
+    "predicate": "HAS_METRIC",
+    "object": "average auto loan rate nearly 8%"
+  },
+  {
+    "subject": "early 2022",
+    "predicate": "HAS_METRIC",
+    "object": "average auto loan rate 3.5%"
+  },
+  {
+    "subject": "2024",
+    "predicate": "FORECASTS",
+    "object": "cap on auto sales despite positive trends"
+  },
+  {
+    "subject": "2025",
+    "predicate": "FORECASTS",
+    "object": "average auto loan rates likely to remain high"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "REGULATES",
+    "object": "EV-friendly policies"
+  },
+  {
+    "subject": "Donald Trump",
+    "predicate": "PREDICTS",
+    "object": "economic bloodbath for auto industry"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "CEO_OF",
+    "object": "Elon Musk"
+  },
+  {
+    "subject": "AAA",
+    "predicate": "REPORTS",
+    "object": "average gas price $2.41 January 2021"
+  },
+  {
+    "subject": "AAA",
+    "predicate": "REPORTS",
+    "object": "average gas price $3.52 July 2024"
+  },
+  {
+    "subject": "Trump",
+    "predicate": "HAS_METRIC",
+    "object": "gas price increase 46%"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "PRODUCES",
+    "object": "more oil than any other country"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "REGULATES",
+    "object": "domestic oil production"
+  },
+  {
+    "subject": "Hyundai Ioniq 6",
+    "predicate": "PRODUCES",
+    "object": "361 miles to a charge"
+  },
+  {
+    "subject": "Hyundai Ioniq 6",
+    "predicate": "HAS_METRIC",
+    "object": "24 kWh per 100 miles"
+  },
+  {
+    "subject": "Americans",
+    "predicate": "PAY",
+    "object": "$0.16 per kWh"
+  },
+  {
+    "subject": "Hyundai Elantra",
+    "predicate": "PRODUCES",
+    "object": "34 mpg combined"
+  },
+  {
+    "subject": "Hyundai Elantra",
+    "predicate": "HAS_METRIC",
+    "object": "2.9 gallons per 100 miles"
+  },
+  {
+    "subject": "gas",
+    "predicate": "HAS_METRIC",
+    "object": "$3.52 per gallon"
+  },
+  {
+    "subject": "Ioniq 6",
+    "predicate": "HAS_METRIC",
+    "object": "$3.84 per 100 miles"
+  },
+  {
+    "subject": "Ioniq 6",
+    "predicate": "HAS_METRIC",
+    "object": "$12.38 for a full tank"
+  },
+  {
+    "subject": "gas",
+    "predicate": "HAS_METRIC",
+    "object": "$10.21 to go 100 miles"
+  },
+  {
+    "subject": "gas",
+    "predicate": "HAS_METRIC",
+    "object": "$43.65 for a full tank"
+  },
+  {
+    "subject": "Utah",
+    "predicate": "HAS_METRIC",
+    "object": "$3.65 per gallon"
+  },
+  {
+    "subject": "electricity",
+    "predicate": "HAS_METRIC",
+    "object": "$0.11 per kWh"
+  },
+  {
+    "subject": "Ioniq 6",
+    "predicate": "HAS_METRIC",
+    "object": "$2.64 to go 100 miles"
+  },
+  {
+    "subject": "gasoline",
+    "predicate": "HAS_METRIC",
+    "object": "four times more expensive than electricity per mile"
+  },
+  {
+    "subject": "1973 oil crisis",
+    "predicate": "REGULATES",
+    "object": "dependency on foreign oil"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "global spending $388 billion in 2022"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "HAS_METRIC",
+    "object": "53% increase from previous year"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "FORECASTS",
+    "object": "23% of new car sales worldwide by 2025"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "3% of car owners driving EVs"
+  },
+  {
+    "subject": "Singapore",
+    "predicate": "HAS_METRIC",
+    "object": "10% of drivers using EVs"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "5% of primary cars in use are EVs"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "HAS_METRIC",
+    "object": "5% of primary cars in use are EVs"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "87% of car owners driving gasoline cars"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "HAS_METRIC",
+    "object": "66% of car owners driving gasoline cars"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "56% of car owners driving gasoline cars"
+  },
+  {
+    "subject": "Singapore",
+    "predicate": "HAS_METRIC",
+    "object": "53% driving gasoline cars"
+  },
+  {
+    "subject": "Singapore",
+    "predicate": "HAS_METRIC",
+    "object": "39% of car owners selecting EVs for next purchase"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "22% of current car owners considering buying an EV"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "HAS_METRIC",
+    "object": "22% of current car owners considering buying an EV"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "17% of current car owners considering buying an EV"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "35% considering buying hybrid cars"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "30% of Gen-Z considering buying an EV"
+  },
+  {
+    "subject": "Singapore",
+    "predicate": "HAS_METRIC",
+    "object": "42% of Gen-Z considering buying an EV"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "35% of EV owners motivated by driving performance"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "1/3 of EV owners motivated by price of EV model"
+  },
+  {
+    "subject": "Singapore",
+    "predicate": "HAS_METRIC",
+    "object": "39% of consumers see EV as top choice"
+  },
+  {
+    "subject": "UK",
+    "predicate": "HAS_METRIC",
+    "object": "22% of consumers see EV as top choice"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "HAS_METRIC",
+    "object": "22% of consumers see EV as top choice"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "17% of consumers see EV as top choice"
+  },
+  {
+    "subject": "Northeast",
+    "predicate": "HAS_METRIC",
+    "object": "58% of potential buyers prioritize charging stations"
+  },
+  {
+    "subject": "Midwest",
+    "predicate": "HAS_METRIC",
+    "object": "45% of potential buyers prioritize charging stations"
+  },
+  {
+    "subject": "South",
+    "predicate": "HAS_METRIC",
+    "object": "53% of potential buyers prioritize cost savings"
+  },
+  {
+    "subject": "West",
+    "predicate": "HAS_METRIC",
+    "object": "53% of potential buyers prioritize price of EV model"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "49% of potential buyers concerned about charging stations"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "excess production capacity more than 5 million vehicles"
+  },
+  {
+    "subject": "China",
+    "predicate": "PRODUCES",
+    "object": "lithium iron phosphate batteries"
+  },
+  {
+    "subject": "US",
+    "predicate": "REGULATES",
+    "object": "Chinese EVs from gaining foothold"
+  },
+  {
+    "subject": "Southeast Asia",
+    "predicate": "MARKET_SHARE",
+    "object": "high market share for Japanese brands"
+  },
+  {
+    "subject": "China",
+    "predicate": "DISPLACES",
+    "object": "Japanese brands in Southeast Asia"
+  },
+  {
+    "subject": "HEVs",
+    "predicate": "HAS_METRIC",
+    "object": "payback period just over three years"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "FORECASTS",
+    "object": "rise 21% year-over-year in 2024"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "FORECASTS",
+    "object": "decline 2% year-over-year in bear-case scenario"
+  },
+  {
+    "subject": "SEIA",
+    "predicate": "FOUNDED_IN",
+    "object": "1974"
+  },
+  {
+    "subject": "SEIA",
+    "predicate": "CEO_OF",
+    "object": "Abigail Ross Hopper"
+  },
+  {
+    "subject": "SEIA",
+    "predicate": "PARTNERS_WITH",
+    "object": "Wood Mackenzie Power & Renewables"
+  },
+  {
+    "subject": "SEIA",
+    "predicate": "HAS_METRIC",
+    "object": "1,200 member companies"
+  },
+  {
+    "subject": "SEIA",
+    "predicate": "HAS_METRIC",
+    "object": "over $60 billion of private investment in 2023"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "over 219 gigawatts (GW) of solar capacity installed"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "37 million homes powered"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "average annual growth rate of 26%"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "40% drop in installation costs over the last decade"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "2.4 GW of new installed capacity in Texas Q3 2024"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "HAS_METRIC",
+    "object": "6% share of total U.S. electrical generation"
+  },
+  {
+    "subject": "California",
+    "predicate": "DOMINATES",
+    "object": "largest state solar market"
+  },
+  {
+    "subject": "California",
+    "predicate": "HAS_METRIC",
+    "object": "28% of new distributed solar capacity paired with storage by 2028"
+  },
+  {
+    "subject": "California",
+    "predicate": "HAS_METRIC",
+    "object": "1.1 GW of residential solar installed in Q3 2024"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "DISPLACES",
+    "object": "0.1% to over 6% of U.S. electrical generation from 2010 to today"
+  },
+  {
+    "subject": "Solar",
+    "predicate": "MARKET_SHARE",
+    "object": "55% of new electric capacity added to the grid in 2023"
+  },
+  {
+    "subject": "China",
+    "predicate": "ANNOUNCES",
+    "object": "Countermeasures Against U.S. Defense Firms and Executives"
+  },
+  {
+    "subject": "US",
+    "predicate": "EXPANDS",
+    "object": "chip export control with 140 additions to the Entity List"
+  },
+  {
+    "subject": "BIS",
+    "predicate": "PUBLISHED",
+    "object": "interim final rule to restrict PRC’s ability to purchase and manufacture high-end semiconductors"
+  },
+  {
+    "subject": "China",
+    "predicate": "OPPOSES",
+    "object": "US actions on export control measures"
+  },
+  {
+    "subject": "DHS",
+    "predicate": "ADDS",
+    "object": "29 New Entities to the UFLPA Entity List"
+  },
+  {
+    "subject": "UFLPA",
+    "predicate": "SERVES",
+    "object": "key tool in Biden-Harris administration’s efforts to combat forced labor"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "MEETS",
+    "object": "Xi at the APEC Summit in Lima, Peru"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "ENGAGED_IN",
+    "object": "discussion on US-China relations"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "RECOMMENDS",
+    "object": "Repealing China’s Preferential Trade Status"
+  },
+  {
+    "subject": "China",
+    "predicate": "DOMINATES",
+    "object": "global EV production 62% in 2022"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "global EV sales 59% in 2022"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "battery manufacturing capacity 0.9 terawatt hours in 2022"
+  },
+  {
+    "subject": "CATL",
+    "predicate": "MARKET_SHARE",
+    "object": "over one-half of global EV battery production"
+  },
+  {
+    "subject": "China",
+    "predicate": "FORECASTS",
+    "object": "one-third global production by 2030"
+  },
+  {
+    "subject": "Chinese EV companies",
+    "predicate": "REPORTS",
+    "object": "30% faster in developing new car models than legacy carmakers"
+  },
+  {
+    "subject": "China",
+    "predicate": "INVESTED_IN",
+    "object": "$230 billion in EV subsidies from 2009 to 2023"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "DOMINATES",
+    "object": "leading Chinese EV manufacturers"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DISPLACES",
+    "object": "Chinese EV offerings in quality and innovativeness"
+  },
+  {
+    "subject": "Pew Research Center",
+    "predicate": "CONDUCTED",
+    "object": "survey of 10,329 U.S. adults from May 30 to June 4, 2023"
+  },
+  {
+    "subject": "Biden administration",
+    "predicate": "ANNOUNCED",
+    "object": "measures aimed at increasing EV adoption"
+  },
+  {
+    "subject": "Biden administration",
+    "predicate": "SET_ASIDE",
+    "object": "$5 billion to create a network of EV charging stations"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "17% extremely or very confident in EV infrastructure"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "30% somewhat confident in EV infrastructure"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "53% not too or not at all confident in EV infrastructure"
+  },
+  {
+    "subject": "Biden",
+    "predicate": "PROPOSED",
+    "object": "new emission limits for automakers"
+  },
+  {
+    "subject": "Americans",
+    "predicate": "HAS_METRIC",
+    "object": "59% oppose phasing out gas-powered vehicles"
+  },
+  {
+    "subject": "Americans",
+    "predicate": "HAS_METRIC",
+    "object": "40% favor phasing out gas-powered vehicles"
+  },
+  {
+    "subject": "Democrats",
+    "predicate": "HAS_METRIC",
+    "object": "64% favor phasing out production of gas-powered vehicles by 2035"
+  },
+  {
+    "subject": "Republicans",
+    "predicate": "HAS_METRIC",
+    "object": "84% oppose phasing out production of gas-powered vehicles by 2035"
+  },
+  {
+    "subject": "Republicans",
+    "predicate": "HAS_METRIC",
+    "object": "73% would feel upset about ending gas-powered vehicle production"
+  },
+  {
+    "subject": "Democrats",
+    "predicate": "HAS_METRIC",
+    "object": "37% would feel excited about ending gas-powered vehicle production"
+  },
+  {
+    "subject": "Democrats",
+    "predicate": "HAS_METRIC",
+    "object": "43% would feel neutral about ending gas-powered vehicle production"
+  },
+  {
+    "subject": "Democrats",
+    "predicate": "HAS_METRIC",
+    "object": "20% would be upset about ending gas-powered vehicle production"
+  },
+  {
+    "subject": "U.S. car sales",
+    "predicate": "HAS_METRIC",
+    "object": "8.5% share of electric vehicles"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "Q2 current market index score 42"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "Q1 market outlook index dropped from 51 to 44"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "profit index at 36 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "new-vehicle sales index at 53 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "used-vehicle sales index at 42 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "used-vehicle inventory index at 42 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "EV sales index score at 41 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "EV market expectations index score at 39 in Q2"
+  },
+  {
+    "subject": "Cox Automotive",
+    "predicate": "HAS_METRIC",
+    "object": "36% of dealers cite Political Climate as a factor holding back business"
+  },
+  {
+    "subject": "Infrastructure Investment and Jobs Act",
+    "predicate": "FUNDED_IN",
+    "object": "$7.5 billion"
+  },
+  {
+    "subject": "Inflation Reduction Act",
+    "predicate": "PASSED_IN",
+    "object": "2021"
+  },
+  {
+    "subject": "California",
+    "predicate": "REGULATES",
+    "object": "ban the sale of new internal combustion engine-powered vehicles by 2035"
+  },
+  {
+    "subject": "PwC",
+    "predicate": "FORECASTS",
+    "object": "EV charging market grow nearly tenfold by 2030"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "27 million EVs on the road by 2030"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "92 million EVs by 2040"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "3 million EVs in 2022 (3% of all new car sales)"
+  },
+  {
+    "subject": "charging segment",
+    "predicate": "FORECASTS",
+    "object": "17% of the entire market by 2030"
+  },
+  {
+    "subject": "Apartment buildings",
+    "predicate": "FORECASTS",
+    "object": "15% of all the market in 2025 and 17% in 2030"
+  },
+  {
+    "subject": "2021 Infrastructure Investment and Jobs Act",
+    "predicate": "FUNDED_IN",
+    "object": "$7.5 billion"
+  },
+  {
+    "subject": "Joe Biden",
+    "predicate": "FORECASTS",
+    "object": "EVs account for half of all car and truck sales by 2030"
+  },
+  {
+    "subject": "New York",
+    "predicate": "INVESTED_IN",
+    "object": "$21 million Central Hudson EV Make-Ready program"
+  },
+  {
+    "subject": "California",
+    "predicate": "INVESTED_IN",
+    "object": "$7 million Bay Area Quality Management District’s Charge! Program"
+  },
+  {
+    "subject": "S&P 500 energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "fell nearly 10% in December 2024"
+  },
+  {
+    "subject": "S&P 500 energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "up close to 20% at its peak"
+  },
+  {
+    "subject": "S&P 500 energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "ended 2024 with a return of just 5.72%"
+  },
+  {
+    "subject": "S&P 500",
+    "predicate": "HAS_METRIC",
+    "object": "gained 25% in 2024"
+  },
+  {
+    "subject": "energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "up more than 20% per year for the three-year period ending December 2024"
+  },
+  {
+    "subject": "energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "12.14% per year over the previous five years"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "largest oil producer"
+  },
+  {
+    "subject": "U.S.",
+    "predicate": "HAS_METRIC",
+    "object": "net oil exporter"
+  },
+  {
+    "subject": "energy sector",
+    "predicate": "HAS_METRIC",
+    "object": "3.2% of the S&P 500 index"
+  },
+  {
+    "subject": "renewable energy sources",
+    "predicate": "HAS_METRIC",
+    "object": "less than 25% of U.S. electricity generation"
+  },
+  {
+    "subject": "European Commission",
+    "predicate": "FORECASTS",
+    "object": "30 million zero-emission vehicles on Europe’s roads by 2030"
+  },
+  {
+    "subject": "European Commission",
+    "predicate": "FORECASTS",
+    "object": "100 climate-neutral European cities by 2030"
+  },
+  {
+    "subject": "European Commission",
+    "predicate": "FORECASTS",
+    "object": "90% reduction in transport emissions by 2050"
+  },
+  {
+    "subject": "Biden Administration",
+    "predicate": "FORECASTS",
+    "object": "50%–52% reduction in GHG emissions by 2030 against 2005 levels"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "23% of total GHG emissions from road transport"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "10% year-on-year decline in emissions in 2020"
+  },
+  {
+    "subject": "Europe",
+    "predicate": "HAS_METRIC",
+    "object": "1.4 million vehicle sales in 2020"
+  },
+  {
+    "subject": "Europe",
+    "predicate": "HAS_METRIC",
+    "object": "3 million electric vehicles on the road today"
+  },
+  {
+    "subject": "Europe",
+    "predicate": "FORECASTS",
+    "object": "40 million EVs by 2030"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "328,000 EV units sold in 2020"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "EV market share grew from 1.9% in 2019 to 2.3% in 2020"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "millionth vehicle from Chinese manufacturing facility"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "60-70% of vehicles sold as EVs"
+  },
+  {
+    "subject": "China",
+    "predicate": "REGULATES",
+    "object": "energy independence"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "80% of world’s polysilicon, wafer, cell, and module manufacturing capacity"
+  },
+  {
+    "subject": "GCL Technology",
+    "predicate": "ACQUIRED_BY",
+    "object": "SunEdison’s solar business"
+  },
+  {
+    "subject": "GCL Technology",
+    "predicate": "PRODUCES",
+    "object": "polysilicon for photovoltaic solar panels"
+  },
+  {
+    "subject": "Luzhou Laojiao",
+    "predicate": "LOCATED_IN",
+    "object": "Liquor City"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "GDP growth exceeded projections at 5.2%"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "Electric Vehicle sales soared at 9.49 million units"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "stocks hit record highs"
+  },
+  {
+    "subject": "Europe",
+    "predicate": "HAS_METRIC",
+    "object": "STOXX 600 Index rose 2.69%"
+  },
+  {
+    "subject": "Japan",
+    "predicate": "HAS_METRIC",
+    "object": "core CPI rose 2.0% YoY in September"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "FOUNDED_IN",
+    "object": "2003"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Roadster"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model S"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model X"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model 3"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model Y"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Cybertruck"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Tesla Semi"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "1.8 million cars delivered worldwide in 2023"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "85% automotive-related revenues in 2024"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "$2.23B to $692.79B market cap increase from 2010 to Aug. 1, 2024"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "31,008% market cap increase"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "50.25% compound annual growth rate"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "6.7% EV market share in China"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "FOUNDED_IN",
+    "object": "1995"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "ACQUIRED_BY",
+    "object": "Berkshire Hathaway"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "PARTNERS_WITH",
+    "object": "Warren Buffett"
+  },
+  {
+    "subject": "US",
+    "predicate": "REGULATES",
+    "object": "oil price shocks"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "50% of vehicles will be EVs in 2040"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "gasoline and diesel use fall by half"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "petroleum products use down by a third"
+  },
+  {
+    "subject": "EV owners",
+    "predicate": "HAS_METRIC",
+    "object": "saved an average of $81 per month compared with ICE vehicle owners"
+  },
+  {
+    "subject": "US electric grid",
+    "predicate": "PRODUCES",
+    "object": "natural gas (39%), coal (20%), nuclear (18%), and renewables (23%)"
+  },
+  {
+    "subject": "China",
+    "predicate": "DOMINATES",
+    "object": "world leader in making and buying EVs"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "EVs sold grew from 1.3 million to 6.8 million"
+  },
+  {
+    "subject": "China",
+    "predicate": "MARKET_SHARE",
+    "object": "world’s largest market for EVs in 2022"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "sold about 800,000 EVs in 2022"
+  },
+  {
+    "subject": "China",
+    "predicate": "INVESTED_IN",
+    "object": "EV technology as a priority science research project in 2001"
+  },
+  {
+    "subject": "Wan Gang",
+    "predicate": "CEO_OF",
+    "object": "China’s minister of science and technology"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "first EV model, the Roadster"
+  },
+  {
+    "subject": "China",
+    "predicate": "PASSED_IN",
+    "object": "subsidy policy officially ended at the end of last year"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "DISPLACES",
+    "object": "Tesla as top-selling electric car seller in Q4 2024"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "HAS_METRIC",
+    "object": "US market share 50.9% Q4 2023"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "HAS_METRIC",
+    "object": "US market share 8.2%"
+  },
+  {
+    "subject": "General Motors",
+    "predicate": "HAS_METRIC",
+    "object": "US market share 6.1%"
+  },
+  {
+    "subject": "NIO",
+    "predicate": "HAS_METRIC",
+    "object": "global market share 1.6%"
+  },
+  {
+    "subject": "Hyundai Motor Company",
+    "predicate": "HAS_METRIC",
+    "object": "global market share 2.54%"
+  },
+  {
+    "subject": "BMW",
+    "predicate": "HAS_METRIC",
+    "object": "global market share 2.8%"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "FORECASTS",
+    "object": "35% growth in sales in 2024"
+  },
+  {
+    "subject": "Electric Vehicles",
+    "predicate": "FORECASTS",
+    "object": "13.3 million units in 2024"
+  },
+  {
+    "subject": "Electric Vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "16.2% of global passenger vehicle sales in 2024"
+  },
+  {
+    "subject": "Electric Vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "9.6 million units in 2023"
+  },
+  {
+    "subject": "Electric Vehicles",
+    "predicate": "HAS_METRIC",
+    "object": "12% market share in 2023"
+  },
+  {
+    "subject": "Electric Cars",
+    "predicate": "HAS_METRIC",
+    "object": "4% market share in 2020"
+  },
+  {
+    "subject": "Electric Cars",
+    "predicate": "HAS_METRIC",
+    "object": "14% market share in 2022"
+  },
+  {
+    "subject": "Electric Cars",
+    "predicate": "FORECASTS",
+    "object": "18% market share in 2024"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "60% of global electric car sales"
+  },
+  {
+    "subject": "China",
+    "predicate": "FOUNDED_IN",
+    "object": "15 years ago"
+  },
+  {
+    "subject": "NIO",
+    "predicate": "ACQUIRED_BY",
+    "object": "Hefei city government"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "OWNS",
+    "object": "10% stake by Berkshire Hathaway"
+  },
+  {
+    "subject": "Berkshire Hathaway",
+    "predicate": "INVESTED_IN",
+    "object": "BYD"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "global battery share 77% in 2022"
+  },
+  {
+    "subject": "China",
+    "predicate": "FORECASTS",
+    "object": "manufacture 26.8 million vehicles in 2024"
+  },
+  {
+    "subject": "China",
+    "predicate": "FORECASTS",
+    "object": "reach one-third of global production by 2030"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "PHEV sales up 98% Q2 2024 YoY"
+  },
+  {
+    "subject": "China",
+    "predicate": "HAS_METRIC",
+    "object": "total EV market growth 35% Q2 2024 YoY"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "total EV sales grew 14% Q2 2024 YoY"
+  },
+  {
+    "subject": "EU",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid market share 32%"
+  },
+  {
+    "subject": "Norway",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid sales growth 69% Q2 2024 YoY"
+  },
+  {
+    "subject": "France",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid sales growth 40% Q2 2024 YoY"
+  },
+  {
+    "subject": "Spain",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid sales growth 27% Q2 2024 YoY"
+  },
+  {
+    "subject": "South Korea",
+    "predicate": "HAS_METRIC",
+    "object": "BEV sales down 3% Q2 2024 YoY"
+  },
+  {
+    "subject": "South Korea",
+    "predicate": "HAS_METRIC",
+    "object": "ICE sales down 18% Q2 2024 YoY"
+  },
+  {
+    "subject": "South Korea",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid sales up 19% Q2 2024 YoY"
+  },
+  {
+    "subject": "South Korea",
+    "predicate": "HAS_METRIC",
+    "object": "hybrid market share 27%"
+  },
+  {
+    "subject": "BEV",
+    "predicate": "HAS_METRIC",
+    "object": "market share 1%"
+  },
+  {
+    "subject": "hybrids",
+    "predicate": "HAS_METRIC",
+    "object": "market share 59% Q2 2024"
+  },
+  {
+    "subject": "The Motley Fool",
+    "predicate": "FOUNDED_IN",
+    "object": "1993"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "MARKET_SHARE",
+    "object": "gained market share during recovery"
+  },
+  {
+    "subject": "Hyundai",
+    "predicate": "MARKET_SHARE",
+    "object": "gained market share during recovery"
+  },
+  {
+    "subject": "EVs",
+    "predicate": "DISPLACES",
+    "object": "internal-combustion vehicles"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "MARKET_SHARE",
+    "object": "premium for powerful electric vehicle brands"
+  },
+  {
+    "subject": "BYD",
+    "predicate": "MARKET_SHARE",
+    "object": "largest EV manufacturer by unit sales"
+  },
+  {
+    "subject": "Toyota",
+    "predicate": "OWNS",
+    "object": "multiple brands"
+  },
+  {
+    "subject": "General Motors",
+    "predicate": "OWNS",
+    "object": "multiple brands"
+  },
+  {
+    "subject": "Ford",
+    "predicate": "OWNS",
+    "object": "multiple brands"
+  },
+  {
+    "subject": "Stellantis",
+    "predicate": "OWNS",
+    "object": "multiple brands"
+  },
+  {
+    "subject": "Honda",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "Li Auto",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "Rivian",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "VinFast",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "Nio",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "Lucid",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "XPeng",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "NWTN",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "Polestar",
+    "predicate": "MARKET_SHARE",
+    "object": "U.S. listing"
+  },
+  {
+    "subject": "United Kingdom",
+    "predicate": "PASSED_IN",
+    "object": "target of net zero emissions by 2050"
+  },
+  {
+    "subject": "Germany",
+    "predicate": "PASSED_IN",
+    "object": "plan to cut greenhouse gas emissions by 40%"
+  },
+  {
+    "subject": "McKinsey",
+    "predicate": "REPORTS",
+    "object": "annual sales of electrified passenger vehicles exceeded ten million units in 2022"
+  },
+  {
+    "subject": "McKinsey",
+    "predicate": "FORECASTS",
+    "object": "sales will reach roughly 40 million in 2030"
+  },
+  {
+    "subject": "US",
+    "predicate": "HAS_METRIC",
+    "object": "2.6 million ports available in 2022"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "need approximately 9.5 million ports by 2025"
+  },
+  {
+    "subject": "US",
+    "predicate": "FORECASTS",
+    "object": "need 28.0 million ports by 2030"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "over 80 percent believe current availability is insufficient"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "70 percent of current EV owners are dissatisfied with current infrastructure"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "want more than 310 miles per full charge"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "40 percent prefer a driving range of 400 miles or more"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "42 percent unable to charge at home"
+  },
+  {
+    "subject": "Survey Respondents",
+    "predicate": "HAS_METRIC",
+    "object": "42 percent indicate charging speed is their most important consideration"
+  }
+]
